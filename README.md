@@ -15,6 +15,7 @@ Nettside: **https://raggen7.github.io**
 | <!--rad:Raggen7_Android_2_Pc-->**Raggen7 Android 2 PC** | Get your phone photos onto the PC in under a minute. No app, cable or cloud. / Få bildene fra mobilen til PC-en på under et minutt. Uten app, kabel eller sky. | [Latest release](https://github.com/Raggen7/Raggen7_Android_2_Pc/releases/latest) |
 | <!--rad:Raggen7_Vaersenter-->**Raggen7 Værsenter** | Weather forecast, radar and storm watch, with a smart desktop widget. / Værvarsel, radar og stormvakt, med en smart widget på skrivebordet. | [Latest release](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest) |
 | <!--rad:Raggen7_PC_Kontroll-->**Raggen7 PC Kontroll** | Is your PC slow, full or acting strange? Find out why, in one program. / Er PC-en treg, full eller mistenkelig? Finn ut hvorfor, i ett program. | [Latest release](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest) |
+| <!--rad:Raggen7_Malerapport-->**Raggen7 Målerapport** | Measurement report for the workshop, with tolerances calculated for you. Extracts dimensions from drawings. / Målerapport for verkstedet, med toleransene regnet ut for deg. Leser mål fra tegninger | [Latest release](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest) |
 <!-- PROGRAMMER_SLUTT -->
 
 

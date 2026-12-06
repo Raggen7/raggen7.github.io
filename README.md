@@ -17,6 +17,7 @@ Nettside: **https://raggen7.github.io**
 | <!--rad:Raggen7_PC_Kontroll-->**Raggen7 PC Kontroll (PC Control)** | Is your PC slow, full or acting strange? Find out why, in one program. / Er PC-en treg, full eller mistenkelig? Finn ut hvorfor, i ett program. | [Latest release](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest) |
 | <!--rad:Raggen7_Malerapport-->**Raggen7 Målerapport (Measurement Report)** | Measurement report for the workshop, with tolerances calculated for you. / Målerapport for verkstedet, med toleransene regnet ut for deg. | [Latest release](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest) |
 | <!--rad:Raggen7_Skjermstudio-->**Raggen7 Skjermstudio (Screen Studio)** | Screen recording with audio and zoom, plus an advanced snipping tool in one app. / Skjermopptak med lyd og zoom, og et avansert utklippsverktøy i samme program. | [Latest release](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest) |
+| <!--rad:Raggen7_Ams_Monitor-->**Raggen7 Ams Monitor** | See your power use live, and what it costs. / Se strømforbruket ditt live, og hva det koster. | [Latest release](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest) |
 <!-- PROGRAMMER_SLUTT -->
 
 

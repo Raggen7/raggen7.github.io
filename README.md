@@ -16,7 +16,7 @@ Nettside: **https://raggen7.github.io**
 | <!--rad:Raggen7_Vaersenter-->**Raggen7 Værsenter (Weather Center)** | Weather forecast, radar and storm watch, with a smart desktop widget. / Værvarsel, radar og stormvakt, med en smart widget på skrivebordet. | [Latest release](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest) |
 | <!--rad:Raggen7_PC_Kontroll-->**Raggen7 PC Kontroll (PC Control)** | Is your PC slow, full or acting strange? Find out why, in one program. / Er PC-en treg, full eller mistenkelig? Finn ut hvorfor, i ett program. | [Latest release](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest) |
 | <!--rad:Raggen7_Malerapport-->**Raggen7 Målerapport (Measurement Report)** | Measurement report for the workshop, with tolerances calculated for you. / Målerapport for verkstedet, med toleransene regnet ut for deg. | [Latest release](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest) |
-| <!--rad:Raggen7_Skjermstudio-->**Raggen7 Skjermstudio (Screen Studio)** | Screen recording with audio and zoom, plus a fast snipping tool in one app. / Skjermopptak med lyd og zoom, og et raskt utklippsverktøy i samme program. | [Latest release](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest) |
+| <!--rad:Raggen7_Skjermstudio-->**Raggen7 Skjermstudio (Screen Studio)** | Screen recording with audio and zoom, plus an advanced snipping tool in one app. / Skjermopptak med lyd og zoom, og et avansert utklippsverktøy i samme program. | [Latest release](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest) |
 <!-- PROGRAMMER_SLUTT -->
 
 

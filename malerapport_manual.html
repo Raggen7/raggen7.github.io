@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- GENERERT av GITHUB_PUBLISER (manualside): rediger manuset i programmet, ikke her -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Enter dimension and tolerance from the drawing, measure the part and see at once whether it is within limits.">
+    <title>Raggen7 Målerapport – manual</title>
+    <link rel="canonical" href="https://raggen7.github.io/malerapport_manual.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Raggen7 Målerapport – manual">
+    <meta property="og:description" content="Enter dimension and tolerance from the drawing, measure the part and see at once whether it is within limits.">
+    <meta property="og:url" content="https://raggen7.github.io/malerapport_manual.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://raggen7.github.io/bilder/malerapport_manual_01.webp">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Raggen7 Målerapport", "description": "Enter dimension and tolerance from the drawing, measure the part and see at once whether it is within limits.", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "url": "https://raggen7.github.io/malerapport_manual.html", "downloadUrl": "https://github.com/Raggen7/Raggen7_Malerapport/releases/latest", "publisher": {"@type": "Organization", "name": "Raggen7"}, "inLanguage": ["en", "no"], "screenshot": "https://raggen7.github.io/bilder/malerapport_manual_01.webp"}</script>
+    <link rel="icon" type="image/png" href="raggen7.png">
+    <style>
+        body { background-color: #0f172a; color: white; font-family: "Segoe UI", Arial, sans-serif; max-width: 1000px; margin: auto; padding: 30px; line-height: 1.55; }
+        h1 { color: #00c8ff; text-align: center; margin-bottom: 4px; }
+        h2 { color: #00c8ff; margin-top: 0; }
+        a { color: #00c8ff; }
+        .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-top: 20px; }
+        .nr { display: inline-block; background: #00c8ff; color: #0f172a; border-radius: 50%; min-width: 30px; height: 30px; text-align: center; font-weight: 700; line-height: 30px; margin-right: 8px; }
+        .step img { width: 100%; height: auto; border: 1px solid #334155; border-radius: 8px; margin-top: 12px; cursor: zoom-in; }
+        .tips, .advarsel { padding: 10px 16px; border-radius: 6px; margin-top: 12px; }
+        .tips { background: #0c4a6e; border-left: 5px solid #38bdf8; }
+        .advarsel { background: #5b3a06; border-left: 5px solid #f59e0b; }
+        .button-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+        .button { background: #00c8ff; color: black; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; border: 0; font-size: 16px; cursor: pointer; }
+        .button:hover { background: #4ddfff; }
+        .sprak { margin-left: auto; display: flex; gap: 6px; }
+        .sprak button { background: #334155; color: white; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+        .sprak button.pa { background: #00c8ff; color: black; font-weight: bold; }
+        .innhold a { display: block; padding: 2px 0; text-decoration: none; }
+        h3 { color: #7dd3fc; margin: 18px 0 6px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+        td, th { border: 1px solid #334155; padding: 6px 10px; text-align: left; vertical-align: top; }
+        th { background: #0f172a; }
+        code { word-break: break-all; background: #0f172a; padding: 1px 6px; border-radius: 4px; }
+        pre { background: #0f172a; padding: 10px 14px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+        .small { color: #94a3b8; font-size: 14px; }
+        body.l-no .en, body.l-en .no { display: none; }
+        dialog { background: #0f172a; border: 1px solid #334155; border-radius: 8px; max-width: 96vw; max-height: 96vh; padding: 8px; }
+        dialog img { max-width: 92vw; max-height: 88vh; display: block; }
+        dialog::backdrop { background: rgba(0, 0, 0, .8); }
+        @media (max-width: 600px) { body { padding: 16px; } .sprak { margin-left: 0; } }
+    </style>
+</head>
+<body class="l-en">
+    <div class="button-bar">
+        <a href="malerapport.html">&larr; <span class="en">Back to the program</span><span class="no">Tilbake til programmet</span></a>
+        <span class="sprak"><button type="button" data-s="no">Norsk</button><button type="button" data-s="en">English</button></span>
+    </div>
+    <h1><span class="no">Raggen7 Målerapport – manual</span><span class="en">Raggen7 Målerapport – manual</span></h1>
+    <div class="card">
+<div class="no"><p>Skriv inn mål og toleranse fra tegningen, mål delen, og se straks om den er innenfor.</p></div><div class="en"><p>Enter dimension and tolerance from the drawing, measure the part and see at once whether it is within limits.</p></div>
+    </div>
+    <div class="card innhold">
+        <h2><span class="en">Contents</span><span class="no">Innhold</span></h2>
+        <a href="#t1"><span class="nr">1</span><span class="no">Åpne et tidligere målebrev</span><span class="en">Åpne et tidligere målebrev</span></a>
+        <a href="#t2"><span class="nr">2</span><span class="no">Målene er lagt inn</span><span class="en">Målene er lagt inn</span></a>
+        <a href="#t3"><span class="nr">3</span><span class="no">Toleranseklasse gir grenser</span><span class="en">Toleranseklasse gir grenser</span></a>
+        <a href="#t4"><span class="nr">4</span><span class="no">Skriv målt verdi</span><span class="en">Skriv målt verdi</span></a>
+        <a href="#t5"><span class="nr">5</span><span class="no">Avvik</span><span class="en">Avvik</span></a>
+        <a href="#t6"><span class="nr">6</span><span class="no">Lag rapport</span><span class="en">Lag rapport</span></a>
+        <a href="#t7"><span class="nr">7</span><span class="no">ISO-oppslag</span><span class="en">ISO-oppslag</span></a>
+        <a href="#t8"><span class="nr">8</span><span class="no">Slett en linje</span><span class="en">Slett en linje</span></a>
+    </div>
+    <section class="card step" id="t1">
+        <h2><span class="nr">1</span><span class="no">Åpne et tidligere målebrev</span><span class="en">Åpne et tidligere målebrev</span></h2>
+        <div class="no"><p>Et tidligere målebrev åpnes med alle verdier, slik at du kan se, endre eller skrive det ut på nytt.</p>
+<ol><li>Åpner en lagret målerapport (.mrap, også gamle .json). Du kan også dra filen inn i vinduet</li><li>Skjemainfo følger med fra den gamle rapporten</li><li>Alle målinger, med OK og AVVIK som da de ble lagret</li></ol></div><div class="en"><p>Et tidligere målebrev åpnes med alle verdier, slik at du kan se, endre eller skrive det ut på nytt.</p>
+<ol><li>Åpner en lagret målerapport (.mrap, også gamle .json). Du kan også dra filen inn i vinduet</li><li>Skjemainfo følger med fra den gamle rapporten</li><li>Alle målinger, med OK og AVVIK som da de ble lagret</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_01.webp" alt="Åpne et tidligere målebrev">
+    </section>
+
+    <section class="card step" id="t2">
+        <h2><span class="nr">2</span><span class="no">Målene er lagt inn</span><span class="en">Målene er lagt inn</span></h2>
+        <div class="no"><p>Resten gjør du i skjemaet. Toleranser som står på tegningen (som ±0,2) er fylt inn.</p>
+<ol><li>Kunde, tegningsnr., revisjon og dato er fylt inn fra tittelfeltet</li><li>Målene fra tegningen står i «Angitt mål»</li><li>Meldingslinjen forteller hva som skjedde</li></ol></div><div class="en"><p>Resten gjør du i skjemaet. Toleranser som står på tegningen (som ±0,2) er fylt inn.</p>
+<ol><li>Kunde, tegningsnr., revisjon og dato er fylt inn fra tittelfeltet</li><li>Målene fra tegningen står i «Angitt mål»</li><li>Meldingslinjen forteller hva som skjedde</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_02.webp" alt="Målene er lagt inn">
+    </section>
+
+    <section class="card step" id="t3">
+        <h2><span class="nr">3</span><span class="no">Toleranseklasse gir grenser</span><span class="en">Toleranseklasse gir grenser</span></h2>
+        <div class="no"><p>Programmet slår opp avvikene i ISO 286-tabellen og regner ut grensene for deg.</p>
+<ol><li>Velg Boring (H7) eller Aksling (d5). Du kan også skrive «32 d5» i Angitt mål</li><li>+TOL og -TOL fylles inn automatisk fra ISO 286</li><li>Øvre og nedre grense i mm</li></ol></div><div class="en"><p>Programmet slår opp avvikene i ISO 286-tabellen og regner ut grensene for deg.</p>
+<ol><li>Velg Boring (H7) eller Aksling (d5). Du kan også skrive «32 d5» i Angitt mål</li><li>+TOL og -TOL fylles inn automatisk fra ISO 286</li><li>Øvre og nedre grense i mm</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_03.webp" alt="Toleranseklasse gir grenser">
+    </section>
+
+    <section class="card step" id="t4">
+        <h2><span class="nr">4</span><span class="no">Skriv målt verdi</span><span class="en">Skriv målt verdi</span></h2>
+        <div class="no"><p>Rader med målt verdi innenfor toleransen blir grønne «OK». Utenfor toleransen blir de røde.</p>
+<ol><li>Skriv målt verdi og trykk Enter. Markøren hopper til neste rad</li><li>OK eller AVVIK vises med en gang. Avvik viser hvor mange mm</li><li>Operatøren fylles inn automatisk</li><li>Tellere: rader, målt og avvik</li></ol></div><div class="en"><p>Rader med målt verdi innenfor toleransen blir grønne «OK». Utenfor toleransen blir de røde.</p>
+<ol><li>Skriv målt verdi og trykk Enter. Markøren hopper til neste rad</li><li>OK eller AVVIK vises med en gang. Avvik viser hvor mange mm</li><li>Operatøren fylles inn automatisk</li><li>Tellere: rader, målt og avvik</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_04.webp" alt="Skriv målt verdi">
+    </section>
+
+    <section class="card step" id="t5">
+        <h2><span class="nr">5</span><span class="no">Avvik</span><span class="en">Avvik</span></h2>
+        <div class="no"><p>Avvik står i rødt. Skriv hva som gjøres med delen i feltet «Avviksbehandling».</p>
+<ol><li>Rad 3: målt 25,035 mm, men øvre grense er 25,021 mm</li><li>Detaljpanelet viser grenser og hvor mye målet er over eller under</li><li>Meldingslinjen: AVVIK, og at målet må avviksbehandles</li></ol></div><div class="en"><p>Avvik står i rødt. Skriv hva som gjøres med delen i feltet «Avviksbehandling».</p>
+<ol><li>Rad 3: målt 25,035 mm, men øvre grense er 25,021 mm</li><li>Detaljpanelet viser grenser og hvor mye målet er over eller under</li><li>Meldingslinjen: AVVIK, og at målet må avviksbehandles</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_05.webp" alt="Avvik">
+    </section>
+
+    <section class="card step" id="t6">
+        <h2><span class="nr">6</span><span class="no">Lag rapport</span><span class="en">Lag rapport</span></h2>
+        <div class="no"><p>Rapporten er alltid svart på hvitt, med side n av N, og kan skrives ut eller sendes som PDF.</p>
+<ol><li>Lagrer målerapporten som fil. Navnet foreslås som Kunde_Tegningsnr</li><li>Lager PDF-rapport</li><li>Viser forhåndsvisning før utskrift</li><li>Tittel, tekster, feltnavn og logo for produsent og mottaker</li></ol></div><div class="en"><p>Rapporten er alltid svart på hvitt, med side n av N, og kan skrives ut eller sendes som PDF.</p>
+<ol><li>Lagrer målerapporten som fil. Navnet foreslås som Kunde_Tegningsnr</li><li>Lager PDF-rapport</li><li>Viser forhåndsvisning før utskrift</li><li>Tittel, tekster, feltnavn og logo for produsent og mottaker</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_06.webp" alt="Lag rapport">
+    </section>
+
+    <section class="card step" id="t7">
+        <h2><span class="nr">7</span><span class="no">ISO-oppslag</span><span class="en">ISO-oppslag</span></h2>
+        <div class="no"><p>Siden ISO-oppslag viser avvik og grenser fra ISO 286 uten at du må lage et skjema.</p>
+<ol><li>Skriv grunnmål i mm</li><li>Skriv klasse, som d5 eller H7</li><li>Svaret: +TOL, -TOL og grenser</li><li>Alle toleranseklasser for dette målet. Valgt klasse er markert</li></ol></div><div class="en"><p>Siden ISO-oppslag viser avvik og grenser fra ISO 286 uten at du må lage et skjema.</p>
+<ol><li>Skriv grunnmål i mm</li><li>Skriv klasse, som d5 eller H7</li><li>Svaret: +TOL, -TOL og grenser</li><li>Alle toleranseklasser for dette målet. Valgt klasse er markert</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_07.webp" alt="ISO-oppslag">
+    </section>
+
+    <section class="card step" id="t8">
+        <h2><span class="nr">8</span><span class="no">Slett en linje</span><span class="en">Slett en linje</span></h2>
+        <div class="no"><p>Slett også med Ctrl+Delete. Delete tømmer bare valgte celler.</p>
+<ol><li>Høyreklikk på raden</li><li>«Slett rad» fjerner raden, og radene under flyttes opp</li><li>«Tøm rad» tømmer innholdet, men beholder plassen</li></ol></div><div class="en"><p>Slett også med Ctrl+Delete. Delete tømmer bare valgte celler.</p>
+<ol><li>Høyreklikk på raden</li><li>«Slett rad» fjerner raden, og radene under flyttes opp</li><li>«Tøm rad» tømmer innholdet, men beholder plassen</li></ol></div>
+        <img loading="lazy" src="bilder/malerapport_manual_08.webp" alt="Slett en linje">
+    </section>
+    <div class="card">
+        <div class="button-bar">
+            <a class="button" href="https://github.com/Raggen7/Raggen7_Malerapport/releases/latest" target="_blank" rel="noopener"><span class="en">Download and try it</span><span class="no">Last ned og test</span></a>
+            <a class="button" href="malerapport.html"><span class="en">About the program</span><span class="no">Om programmet</span></a>
+        </div>
+        <p class="small"><span class="en">Last updated</span><span class="no">Sist oppdatert</span>: 2026-12-06 &middot; e-post raggen7@live.no</p>
+    </div>
+    <dialog id="stor"><img alt=""></dialog>
+    <script>
+        (function () {
+            var b = document.body, v = (localStorage.getItem("manual_sprak") || ((navigator.language || "en").toLowerCase().match(/^(no|nb|nn)/) ? "no" : "en"));
+            function sett(s) {
+                b.className = "l-" + s; document.documentElement.lang = s;
+                var k = document.querySelectorAll(".sprak button");
+                for (var i = 0; i < k.length; i++) k[i].className = k[i].getAttribute("data-s") === s ? "pa" : "";
+                try { localStorage.setItem("manual_sprak", s); } catch (e) {}
+            }
+            var kn = document.querySelectorAll(".sprak button");
+            for (var i = 0; i < kn.length; i++) kn[i].onclick = function () { sett(this.getAttribute("data-s")); };
+            sett(v);
+            var d = document.getElementById("stor"), bi = d.querySelector("img"), ib = document.querySelectorAll(".step img");
+            for (var j = 0; j < ib.length; j++) ib[j].onclick = function () { bi.src = this.src; d.showModal(); };
+            d.onclick = function () { d.close(); };
+        })();
+    </script>
+</body>
+</html>

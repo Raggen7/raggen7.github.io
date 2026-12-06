@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- GENERERT av GITHUB_PUBLISER (manualside): rediger manuset i programmet, ikke her -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to connect the program to your electricity meter. Takes about 5 minutes.">
+    <title>RAGGEN7 AMS Monitor – getting started</title>
+    <link rel="canonical" href="https://raggen7.github.io/amsmonitor_manual.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RAGGEN7 AMS Monitor – getting started">
+    <meta property="og:description" content="How to connect the program to your electricity meter. Takes about 5 minutes.">
+    <meta property="og:url" content="https://raggen7.github.io/amsmonitor_manual.html">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Raggen7 Ams Monitor", "description": "How to connect the program to your electricity meter. Takes about 5 minutes.", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "url": "https://raggen7.github.io/amsmonitor_manual.html", "downloadUrl": "https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest", "publisher": {"@type": "Organization", "name": "Raggen7"}, "inLanguage": ["en", "no"]}</script>
+    <link rel="icon" type="image/png" href="raggen7.png">
+    <style>
+        body { background-color: #0f172a; color: white; font-family: "Segoe UI", Arial, sans-serif; max-width: 1000px; margin: auto; padding: 30px; line-height: 1.55; }
+        h1 { color: #00c8ff; text-align: center; margin-bottom: 4px; }
+        h2 { color: #00c8ff; margin-top: 0; }
+        a { color: #00c8ff; }
+        .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-top: 20px; }
+        .nr { display: inline-block; background: #00c8ff; color: #0f172a; border-radius: 50%; min-width: 30px; height: 30px; text-align: center; font-weight: 700; line-height: 30px; margin-right: 8px; }
+        .step img { width: 100%; height: auto; border: 1px solid #334155; border-radius: 8px; margin-top: 12px; cursor: zoom-in; }
+        .tips, .advarsel { padding: 10px 16px; border-radius: 6px; margin-top: 12px; }
+        .tips { background: #0c4a6e; border-left: 5px solid #38bdf8; }
+        .advarsel { background: #5b3a06; border-left: 5px solid #f59e0b; }
+        .button-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+        .button { background: #00c8ff; color: black; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; border: 0; font-size: 16px; cursor: pointer; }
+        .button:hover { background: #4ddfff; }
+        .sprak { margin-left: auto; display: flex; gap: 6px; }
+        .sprak button { background: #334155; color: white; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+        .sprak button.pa { background: #00c8ff; color: black; font-weight: bold; }
+        .innhold a { display: block; padding: 2px 0; text-decoration: none; }
+        h3 { color: #7dd3fc; margin: 18px 0 6px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+        td, th { border: 1px solid #334155; padding: 6px 10px; text-align: left; vertical-align: top; }
+        th { background: #0f172a; }
+        code { word-break: break-all; background: #0f172a; padding: 1px 6px; border-radius: 4px; }
+        pre { background: #0f172a; padding: 10px 14px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+        .small { color: #94a3b8; font-size: 14px; }
+        body.l-no .en, body.l-en .no { display: none; }
+        dialog { background: #0f172a; border: 1px solid #334155; border-radius: 8px; max-width: 96vw; max-height: 96vh; padding: 8px; }
+        dialog img { max-width: 92vw; max-height: 88vh; display: block; }
+        dialog::backdrop { background: rgba(0, 0, 0, .8); }
+        @media (max-width: 600px) { body { padding: 16px; } .sprak { margin-left: 0; } }
+    </style>
+</head>
+<body class="l-en">
+    <div class="button-bar">
+        <a href="amsmonitor.html">&larr; <span class="en">Back to the program</span><span class="no">Tilbake til programmet</span></a>
+        <span class="sprak"><button type="button" data-s="no">Norsk</button><button type="button" data-s="en">English</button></span>
+    </div>
+    <h1><span class="no">RAGGEN7 AMS Monitor – kom i gang</span><span class="en">RAGGEN7 AMS Monitor – getting started</span></h1>
+    <div class="card">
+<div class="no"><p>Slik kobler du programmet til strømmåleren din. Tar ca. 5 minutter.</p></div><div class="en"><p>How to connect the program to your electricity meter. Takes about 5 minutes.</p></div>
+    </div>
+    <div class="card innhold">
+        <h2><span class="en">Contents</span><span class="no">Innhold</span></h2>
+        <a href="#t1"><span class="nr">1</span><span class="no">Hva du trenger</span><span class="en">What you need</span></a>
+        <a href="#t2"><span class="nr">2</span><span class="no">Slik virker det</span><span class="en">How it works</span></a>
+        <a href="#t3"><span class="nr">3</span><span class="no">Slå på «Lokal API» og finn adressen</span><span class="en">Turn on &quot;Local API&quot; and find the address</span></a>
+        <a href="#t4"><span class="nr">4</span><span class="no">Legg inn adressen og test</span><span class="en">Enter the address and test</span></a>
+        <a href="#t5"><span class="nr">5</span><span class="no">Live-siden</span><span class="en">The Live page</span></a>
+        <a href="#t6"><span class="nr">6</span><span class="no">Fyll inn prisene dine</span><span class="en">Enter your prices</span></a>
+        <a href="#t7"><span class="nr">7</span><span class="no">Andre dongler og målere</span><span class="en">Other dongles and meters</span></a>
+        <a href="#t8"><span class="nr">8</span><span class="no">Får du ikke kontakt?</span><span class="en">No contact?</span></a>
+        <a href="#t9"><span class="nr">9</span><span class="no">Valgfritt: logg døgnet rundt og se det på mobilen</span><span class="en">Optional: log around the clock and view it on your phone</span></a>
+    </div>
+    <section class="card step" id="t1">
+        <h2><span class="nr">1</span><span class="no">Hva du trenger</span><span class="en">What you need</span></h2>
+        <div class="no"><ul><li>En strømmåler med <b>AMS/HAN-port</b>. Det har alle nye målere i Norge. Nettselskapet kan slå på porten hvis den er stengt.</li><li>En <b>dongle</b> som er koblet til den porten og sender målingene på wifi. Programmet er laget for <b>HomeWizard P1-måleren</b> (den lille adapteren du styrer med HomeWizard Energy-appen).</li><li>PC-en og måleren må være på <b>samme wifi/nettverk</b>.</li></ul></div><div class="en"><ul><li>An electricity meter with an <b>AMS/HAN port</b>. All new meters in Norway have one. Your grid company can enable the port if it is closed.</li><li>A <b>dongle</b> plugged into that port that sends the readings over wifi. The program is made for the <b>HomeWizard P1 meter</b> (the small adapter you control with the HomeWizard Energy app).</li><li>The PC and the dongle must be on the <b>same wifi/network</b>.</li></ul></div>
+    </section>
+
+    <section class="card step" id="t2">
+        <h2><span class="nr">2</span><span class="no">Slik virker det</span><span class="en">How it works</span></h2>
+        <div class="no"><p>Måleren i huset (AMS) måler strømmen. Donglen leser tallene ut av måleren hvert 10. sekund og legger dem ut på hjemmenettverket ditt. Programmet spør donglen direkte (ikke over internett) og lagrer målingene på PC-en, slik at du ser forbruk, kostnad og kurver.</p>
+<div class="tips"><b>Appen din er ikke unik.</b> HomeWizard-appen er bare mobilappen til samme dongle. Programmet snakker med donglen via «Lokal API», som HomeWizard har bygget inn. Andre merker har ofte andre måter å gjøre det på (se punkt 7).</div></div><div class="en"><p>The meter in your house (AMS) measures the power. The dongle reads the numbers from the meter every 10 seconds and publishes them on your home network. The program asks the dongle directly (not over the internet) and stores the readings on the PC, so you can see consumption, cost and curves.</p>
+<div class="tips"><b>Your app is not unique.</b> The HomeWizard app is just the phone app for the same dongle. The program talks to the dongle through the &quot;Local API&quot; that HomeWizard has built in. Other brands often do it differently (see step 7).</div></div>
+    </section>
+
+    <section class="card step" id="t3">
+        <h2><span class="nr">3</span><span class="no">Slå på «Lokal API» og finn adressen</span><span class="en">Turn on &quot;Local API&quot; and find the address</span></h2>
+        <div class="no"><ol><li>Åpne <b>HomeWizard Energy</b>-appen på mobilen.</li><li>Gå til innstillinger for måleren din (P1-måleren) og slå på <b>«Lokal API»</b>. Uten dette svarer ikke donglen programmet.</li><li>Finn <b>IP-adressen</b> til donglen. Den ser ut som <code>192.168.77.10</code> (fire tall med punktum). Den står som regel i appen under informasjon om enheten, eller du finner den i <b>ruteren</b> din under «tilkoblede enheter» (se etter HomeWizard eller p1meter).</li></ol>
+<div class="advarsel"><b>Tips:</b> Adressen kan endre seg når ruteren starter på nytt. Gå inn i ruteren og velg «fast IP» (reservert adresse) for donglen, så slipper du å legge den inn på nytt.</div></div><div class="en"><ol><li>Open the <b>HomeWizard Energy</b> app on your phone.</li><li>Go to the settings for your meter (the P1 meter) and turn on <b>&quot;Local API&quot;</b>. Without this the dongle will not answer the program.</li><li>Find the dongle&#x27;s <b>IP address</b>. It looks like <code>192.168.77.10</code> (four numbers separated by dots). It is usually shown in the app under information about the device, or you can find it in your <b>router</b> under &quot;connected devices&quot; (look for HomeWizard or p1meter).</li></ol>
+<div class="advarsel"><b>Tip:</b> The address can change when the router restarts. Go into the router and choose &quot;fixed IP&quot; (reserved address) for the dongle, so you do not have to enter it again.</div></div>
+    </section>
+
+    <section class="card step" id="t4">
+        <h2><span class="nr">4</span><span class="no">Legg inn adressen og test</span><span class="en">Enter the address and test</span></h2>
+        <div class="no"><ol><li>Start RAGGEN7 AMS Monitor og trykk <b>«Innstillinger»</b> nederst i menyen til venstre.</li><li>Se på boksen <b>«Måleren»</b> øverst til venstre:</li></ol>
+<p><b>1</b> Skriv <b>IP-adressen</b> til donglen i «Måleren sin adresse».<br><b>2</b> Trykk <b>«Test tilkobling»</b>. Står det grønn tekst, for eksempel «Kontakt. Effekt nå 1 470 W», er alt i orden. Står det rød tekst, gå til punkt 8.<br><b>3</b> NAS-feltet er valgfritt. La det stå tomt hvis du ikke har en NAS som logger døgnet rundt.<br><b>4</b> «Hvor ofte det måles»: 10 sekunder er riktig, siden donglen bare sender nye tall omtrent så ofte.</p>
+<p>Målingen starter av seg selv når programmet er åpent. Gå til <b>«Live»</b> for å se den.</p></div><div class="en"><ol><li>Start RAGGEN7 AMS Monitor and press <b>&quot;Settings&quot;</b> at the bottom of the menu on the left.</li><li>Look at the box <b>&quot;The meter&quot;</b> at the top left:</li></ol>
+<p><b>1</b> Enter the dongle&#x27;s <b>IP address</b> in &quot;The meter&#x27;s address&quot;.<br><b>2</b> Press <b>&quot;Test connection&quot;</b>. If you see green text, for example &quot;Contact. Power now 1,470 W&quot;, everything is fine. If you see red text, go to step 8.<br><b>3</b> The NAS field is optional. Leave it empty if you do not have a NAS that logs around the clock.<br><b>4</b> &quot;How often to measure&quot;: 10 seconds is right, since the dongle only sends new numbers about that often.</p>
+<p>Measuring starts by itself when the program is open. Go to <b>&quot;Live&quot;</b> to see it.</p></div>
+        <img loading="lazy" src="bilder/amsmonitor_manual_04.webp" alt="Enter the address and test">
+    </section>
+
+    <section class="card step" id="t5">
+        <h2><span class="nr">5</span><span class="no">Live-siden</span><span class="en">The Live page</span></h2>
+        <div class="no"><ul><li>Øverst: effekt akkurat nå, forbruk i dag og denne måneden, og strøm (ampere) per fase.</li><li>Prisboksene viser hva en kWh koster akkurat nå, delt i strøm, nettleie, avgifter og påslag.</li><li>Kurven viser effekten over tid. Rull med musehjulet for å zoome, dra for å bla bakover, og hold musen over kurven for å se tid og effekt.</li></ul></div><div class="en"><ul><li>At the top: power right now, consumption today and this month, and current (amps) per phase.</li><li>The price boxes show what one kWh costs right now, split into energy, grid rent, fees and markup.</li><li>The curve shows power over time. Scroll with the mouse wheel to zoom, drag to go back in time, and hold the mouse over the curve to see time and power.</li></ul></div>
+        <img loading="lazy" src="bilder/amsmonitor_manual_05.webp" alt="The Live page">
+    </section>
+
+    <section class="card step" id="t6">
+        <h2><span class="nr">6</span><span class="no">Fyll inn prisene dine</span><span class="en">Enter your prices</span></h2>
+        <div class="no"><p>For riktig kostnad må du velge hvor du bor og hvilken strømavtale du har. Det gjør du også under «Innstillinger»:</p>
+<table><tr><th>Boks</th><th>Hva du gjør</th></tr><tr><td>Prisområde og strømavtale</td><td>Velg prisområde (NO1–NO5, se kartet hos nettselskapet), og skriv inn påslag og fastbeløp fra strømleverandøren din (står på regningen).</td></tr><tr><td>Norgespris</td><td>Kryss av hvis du har Norgespris-avtalen. Da er energiprisen den samme hele døgnet.</td></tr><tr><td>Nettleie</td><td>Velg <b>nettselskapet ditt</b> i listen. Da hentes nettleien og kapasitetstrinnene automatisk. Finner du det ikke, velg «Egendefinert» og skriv inn tallene fra regningen.</td></tr></table></div><div class="en"><p>For a correct cost you must choose where you live and which electricity agreement you have. You do this under &quot;Settings&quot; as well:</p>
+<table><tr><th>Box</th><th>What you do</th></tr><tr><td>Price area and electricity agreement</td><td>Choose your price area (NO1–NO5, see the map at your grid company) and enter the markup and fixed amount from your electricity supplier (shown on your bill).</td></tr><tr><td>Norgespris</td><td>Tick this if you have the Norgespris agreement. The energy price is then the same all day.</td></tr><tr><td>Grid rent</td><td>Choose <b>your grid company</b> in the list. The grid rent and capacity steps are then fetched automatically. If you cannot find it, choose &quot;Custom&quot; and enter the numbers from your bill.</td></tr></table></div>
+        <img loading="lazy" src="bilder/amsmonitor_manual_06.webp" alt="Enter your prices">
+    </section>
+
+    <section class="card step" id="t7">
+        <h2><span class="nr">7</span><span class="no">Andre dongler og målere</span><span class="en">Other dongles and meters</span></h2>
+        <div class="no"><p>Programmet leser data i HomeWizard sitt format. Det betyr:</p>
+<ul><li><b>Virker:</b> HomeWizard P1-måler (og andre HomeWizard-enheter som bruker samme lokale API).</li><li><b>Virker ikke uten videre:</b> andre merker (for eksempel Tibber Pulse eller dongler fra nettselskapet). De sender ofte bare til en skytjeneste, eller bruker en annen protokoll som MQTT. Jeg har ikke testet disse.</li></ul>
+<div class="tips">Vil du bruke programmet med en annen dongle, må det legges til støtte for den. Da trengs navnet på donglen og hvordan den gir ut data (lokal adresse, MQTT e.l.).</div></div><div class="en"><p>The program reads data in HomeWizard&#x27;s format. That means:</p>
+<ul><li><b>Works:</b> HomeWizard P1 meter (and other HomeWizard devices that use the same local API).</li><li><b>Does not work out of the box:</b> other brands (for example Tibber Pulse or dongles from your grid company). They often only send to a cloud service, or use another protocol such as MQTT. I have not tested these.</li></ul>
+<div class="tips">If you want to use the program with another dongle, support for it must be added. For that I need the name of the dongle and how it outputs data (local address, MQTT or similar).</div></div>
+    </section>
+
+    <section class="card step" id="t8">
+        <h2><span class="nr">8</span><span class="no">Får du ikke kontakt?</span><span class="en">No contact?</span></h2>
+        <div class="no"><table><tr><th>Sjekk</th><th>Hvorfor</th></tr><tr><td>Er «Lokal API» slått på i HomeWizard-appen?</td><td>Uten den svarer ikke donglen.</td></tr><tr><td>Er adressen riktig?</td><td>Sjekk i ruteren. Adressen kan ha endret seg.</td></tr><tr><td>Samme wifi?</td><td>PC-en og donglen må være på samme nettverk. Et «gjestenett» eller 5 GHz/2,4 GHz delt i to nett kan hindre kontakt.</td></tr><tr><td>Åpner adressen i nettleseren?</td><td>Skriv <code>http://192.168.77.10/api/v1/data</code> (med din adresse) i nettleseren. Ser du en tekst med tall som «active_power_w», virker donglen, og problemet ligger i PC-en (brannmur eller nettverk).</td></tr><tr><td>Er donglen på og koblet til måleren?</td><td>Sjekk i HomeWizard-appen at måleren vises som tilkoblet og viser forbruk.</td></tr></table></div><div class="en"><table><tr><th>Check</th><th>Why</th></tr><tr><td>Is &quot;Local API&quot; turned on in the HomeWizard app?</td><td>Without it the dongle does not answer.</td></tr><tr><td>Is the address correct?</td><td>Check in the router. The address may have changed.</td></tr><tr><td>Same wifi?</td><td>The PC and the dongle must be on the same network. A &quot;guest network&quot; or a 5 GHz/2.4 GHz split into two networks can prevent contact.</td></tr><tr><td>Does the address open in the browser?</td><td>Type <code>http://192.168.77.10/api/v1/data</code> (with your address) in the browser. If you see text with numbers such as &quot;active_power_w&quot;, the dongle works and the problem is on the PC (firewall or network).</td></tr><tr><td>Is the dongle on and connected to the meter?</td><td>Check in the HomeWizard app that the meter shows as connected and shows consumption.</td></tr></table></div>
+    </section>
+
+    <section class="card step" id="t9">
+        <h2><span class="nr">9</span><span class="no">Valgfritt: logg døgnet rundt og se det på mobilen</span><span class="en">Optional: log around the clock and view it on your phone</span></h2>
+        <div class="no"><p>PC-en må være på for å måle. Med en liten tjeneste på en maskin som alltid står på, får du i tillegg:</p>
+<ul><li>målinger hele døgnet, også når PC-en er av (PC-programmet henter det som mangler med knappen «Hent fra NAS nå»)</li><li>en <b>nettside med live-kurve på mobilen</b>, også når du er borte fra hjemmet</li><li><b>varsel på mobilen</b> hvis forbruket blir for høyt</li></ul>
+<h3>Hva Python gjør på NAS-en</h3>
+<p>Tjenesten er ett lite program (<code>ams_monitor_nas.py</code>) skrevet i språket Python. «Python» på NAS-en er bare motoren som kjører programmet, ingenting du bruker selv. Programmet gjør fire ting, og trenger ingen ekstra tillegg:</p>
+<ol><li>spør donglen hvert 10. sekund om effekt og målerstand</li><li>lagrer målingene i en liten database (<code>strom.db</code>) på disken</li><li>viser en nettside på port 8765 som du åpner i nettleseren på PC eller mobil</li><li>sender melding til mobilen (via ntfy) hvis grensene du har satt overskrides</li></ol>
+<h3>Hva som må finnes på maskinen</h3>
+<table><tr><th>Program</th><th>Må være med?</th><th>Hva det brukes til</th></tr><tr><td><b>Python 3.9 eller nyere</b></td><td>Ja</td><td>Kjører tjenesten.</td></tr><tr><td><b>Tailscale</b></td><td>Bare hvis du vil nå nettsiden utenfra</td><td>Privat, kryptert forbindelse mellom mobilen og NAS-en (se under).</td></tr><tr><td><b>ntfy</b> (app på mobilen)</td><td>Bare hvis du vil ha varsler</td><td>Gratis tjeneste som viser meldingen på mobilen.</td></tr><tr><td>Docker</td><td>Nei</td><td>Brukes ikke.</td></tr></table>
+<div class="tips"><b>Det må ikke være en Synology.</b> Alt som kan kjøre Python og står på hele tiden, duger: Synology og QNAP, en Raspberry Pi eller annen Linux-maskin, eller en gammel Windows-PC. Jeg har bare testet på en Synology DS416play (DSM 7.2); på de andre følger du samme prinsipp.</div>
+<h3>Synology: steg for steg (slik jeg gjorde det)</h3>
+<ol><li><b>Installer Python.</b> Åpne Package Center, søk «Python» og installer <b>Python 3.9</b>.</li><li><b>Lag en mappe og kopier to filer.</b> I din hjemmemappe lager du <code>Raggen7_AMS_Monitor</code> og legger inn <code>ams_monitor_nas.py</code> og <code>ams_innsikt.py</code> (finnes i <code>nas</code>-mappen til programmet). På PC-en ser mappen slik ut: <code>\\&lt;NAS&gt;\homes\Raggen7_AMS_Monitor</code>. På NAS-en heter den <code>/volume1/homes/Raggen7_AMS_Monitor/</code>.</li><li><b>Lag en oppgave som starter tjenesten.</b> Kontrollpanel → Oppgaveplanlegger → Opprett → Utløst oppgave → Brukerdefinert skript. Sett <b>bruker = root</b> (ikke din egen bruker, da blir oppgaven «Avbrutt»), hendelse = <b>Oppstart</b>. Under «Oppgaveinnstillinger» skriver du dette som kommando (bytt IP-adressen til donglen din): <code>python3 /volume1/homes/Raggen7_AMS_Monitor/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 --pris 1.00</code></li><li><b>Start oppgaven</b> (høyreklikk → Kjør). Åpne <code>http://192.168.77.20:8765/</code> (NAS-ens adresse, med <code>:8765</code> bak) i nettleseren. Da skal du se live-siden. (<code>:5000</code> er Synology sin egen side, ikke denne.)</li><li><b>Stoppe eller starte på nytt.</b> Å slette oppgaven stopper ikke et program som kjører. Lag en engangsoppgave (bruker root) med <code>pkill -f ams_monitor_nas.py</code>, kjør den, og start så hovedoppgaven igjen. Eller start NAS-en på nytt.</li><li><b>Legg adressen inn i PC-programmet:</b> Innstillinger → Måleren → «NAS-tjenesten» → <code>http://192.168.77.20:8765/</code>. Trykk «Hent fra NAS nå».</li></ol>
+<h3>Andre maskiner</h3>
+<table><tr><th>Maskin</th><th>Slik starter du tjenesten</th></tr><tr><td>Raspberry Pi / Linux</td><td><code>python3 /home/pi/ams/ams_monitor_nas.py --ip 192.168.77.10 --port 8765</code> For å starte automatisk ved oppstart: legg til linjen <code>@reboot python3 /home/pi/ams/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 &amp;</code> i <code>crontab -e</code>.</td></tr><tr><td>Windows-PC som står på</td><td><code>python ams_monitor_nas.py --ip 192.168.77.10 --port 8765</code> Lag en oppgave i «Oppgaveplanlegger» som kjører den ved oppstart.</td></tr></table>
+<h3>Tailscale: nå nettsiden fra mobilen utenfor hjemmet</h3>
+<p><b>Hva det gjør:</b> Tailscale lager et privat, kryptert nettverk mellom enhetene dine (NAS og mobil). Hver enhet får en egen adresse som begynner på <code>100.</code>, og de finner hverandre over internett uten at du åpner noe i ruteren. Bare enhetene som er logget inn på <b>din</b> konto kommer inn. Det er gratis for privat bruk.</p>
+<ol><li><b>Lag konto.</b> Gå til <code>tailscale.com</code> og trykk «Get started». Du logger inn med en eksisterende Google-, Microsoft-, Apple- eller GitHub-konto. Du lager ikke noe eget passord.</li><li><b>Installer og slå på på NAS-en.</b> Package Center → søk «Tailscale» → installer → åpne den → «Log in». Du får en lenke som du åpner i nettleseren og logger inn med <b>samme konto</b>. Trykk «Connect».</li><li><b>Installer på mobilen.</b> Last ned appen <b>Tailscale</b> (Google Play / App Store), logg inn med <b>samme konto</b> og slå bryteren på.</li><li><b>Finn adressen.</b> Åpne <code>login.tailscale.com/admin/machines</code> på PC-en. Der står alle enhetene dine med adresse (for eksempel <code>100.x.y.z</code>) og navn (for eksempel <code>min-nas</code>).</li><li><b>Åpne siden på mobilen</b> (Tailscale må være på): <code>http://100.x.y.z:8765</code> eller <code>http://min-nas:8765</code>. Bruk <b>http</b>, ikke https. Nettleseren kan skrive «ikke sikker», men forbindelsen er kryptert av Tailscale. Legg siden som bokmerke eller på startskjermen.</li></ol>
+<div class="advarsel"><b>Sikkerhet:</b> Ikke åpne port 8765 i ruteren og ikke slå på «Funnel» i Tailscale. Da ville siden bli synlig for alle. Med bare Tailscale kommer kun dine egne enheter inn.</div>
+<h3>Slik ser det ut på mobilen</h3>
+<p>Øverst effekt nå og forbruk. Under kurven med knapper for tidsrom (1 min til 24 timer), pilene og «Gå til dag» for å se bakover, og en stiplet linje for snittet. Dra for å bla, knip for å zoome, trykk på kurven for å se tid og effekt.</p>
+<h3>Varsel til mobilen (ntfy)</h3>
+<ol><li>Installer appen <b>ntfy</b> på mobilen. Trykk + og abonner på et langt, tilfeldig <b>emnenavn</b> du finner på selv, for eksempel <code>raggen7-ams-ditt-hemmelige-navn</code>. Navnet fungerer som passord, så ikke del det.</li><li>Bytt kommandoen i NAS-oppgaven til denne (bytt emnet): <code>python3 /volume1/homes/Raggen7_AMS_Monitor/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 --pris 1.00 --ntfy raggen7-ams-ditt-hemmelige-navn --varsel-w 2600 --varsel-a 10 --varsel-sek 30 --natt-w 150</code></li><li>Test fra PC-en (skal gi en melding på mobilen): <code>curl -d &quot;Test fra AMS Monitor&quot; ntfy.sh/raggen7-ams-ditt-hemmelige-navn</code></li></ol>
+<table><tr><th>Valg</th><th>Betyr</th></tr><tr><td><code>--varsel-w 2600</code></td><td>varsle når effekten er over 2600 W (0 = av)</td></tr><tr><td><code>--varsel-a 10</code></td><td>varsle når en fase er over 10 A (0 = av)</td></tr><tr><td><code>--varsel-sek 30</code></td><td>grensen må være overskredet så lenge (sekunder)</td></tr><tr><td><code>--natt-w 150</code></td><td>varsle hvis forbruket er over 150 W midt på natta (00–05)</td></tr><tr><td><code>--pris 1.00</code></td><td>kroner per kWh som nettsiden bruker til å vise ca. kostnad</td></tr></table>
+<p>Meldingene går via ntfy.sh og inneholder bare en kort tekst. Fullstendig veiledning: <code>nas\OPPSETT_SYNOLOGY.md</code>.</p></div><div class="en"><p>The PC has to be on to measure. With a small service on a machine that is always on, you also get:</p>
+<ul><li>measurements all day and night, even when the PC is off (the PC program fetches what is missing with the button &quot;Fetch from NAS now&quot;)</li><li>a <b>web page with a live curve on your phone</b>, even when you are away from home</li><li><b>notifications on your phone</b> if consumption gets too high</li></ul>
+<h3>What Python does on the NAS</h3>
+<p>The service is one small program (<code>ams_monitor_nas.py</code>) written in the Python language. &quot;Python&quot; on the NAS is just the engine that runs the program, nothing you use yourself. The program does four things and needs no extra add-ons:</p>
+<ol><li>asks the dongle for power and meter reading every 10 seconds</li><li>stores the readings in a small database (<code>strom.db</code>) on the disk</li><li>shows a web page on port 8765 that you open in the browser on a PC or phone</li><li>sends a message to your phone (via ntfy) if the limits you have set are exceeded</li></ol>
+<h3>What must be on the machine</h3>
+<table><tr><th>Program</th><th>Required?</th><th>What it is used for</th></tr><tr><td><b>Python 3.9 or newer</b></td><td>Yes</td><td>Runs the service.</td></tr><tr><td><b>Tailscale</b></td><td>Only if you want to reach the web page from outside</td><td>A private, encrypted connection between your phone and the NAS (see below).</td></tr><tr><td><b>ntfy</b> (app on the phone)</td><td>Only if you want notifications</td><td>A free service that shows the message on your phone.</td></tr><tr><td>Docker</td><td>No</td><td>Not used.</td></tr></table>
+<div class="tips"><b>It does not have to be a Synology.</b> Anything that can run Python and is always on will do: Synology and QNAP, a Raspberry Pi or another Linux machine, or an old Windows PC. I have only tested on a Synology DS416play (DSM 7.2); on the others you follow the same principle.</div>
+<h3>Synology: step by step (the way I did it)</h3>
+<ol><li><b>Install Python.</b> Open Package Center, search for &quot;Python&quot; and install <b>Python 3.9</b>.</li><li><b>Create a folder and copy two files.</b> In your home folder, create <code>Raggen7_AMS_Monitor</code> and put <code>ams_monitor_nas.py</code> and <code>ams_innsikt.py</code> in it (found in the program&#x27;s <code>nas</code> folder). On the PC the folder looks like this: <code>\\&lt;NAS&gt;\homes\Raggen7_AMS_Monitor</code>. On the NAS it is called <code>/volume1/homes/Raggen7_AMS_Monitor/</code>.</li><li><b>Create a task that starts the service.</b> Control Panel → Task Scheduler → Create → Triggered task → User-defined script. Set <b>user = root</b> (not your own user, or the task shows as &quot;Aborted&quot;), event = <b>Boot-up</b>. Under &quot;Task settings&quot; enter this as the command (replace the IP address with your dongle&#x27;s): <code>python3 /volume1/homes/Raggen7_AMS_Monitor/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 --pris 1.00</code></li><li><b>Start the task</b> (right-click → Run). Open <code>http://192.168.77.20:8765/</code> (the NAS address, with <code>:8765</code> at the end) in the browser. You should see the live page. (<code>:5000</code> is Synology&#x27;s own page, not this one.)</li><li><b>Stop or restart.</b> Deleting the task does not stop a program that is running. Create a one-time task (user root) with <code>pkill -f ams_monitor_nas.py</code>, run it, and then start the main task again. Or restart the NAS.</li><li><b>Enter the address in the PC program:</b> Settings → The meter → &quot;NAS service&quot; → <code>http://192.168.77.20:8765/</code>. Press &quot;Fetch from NAS now&quot;.</li></ol>
+<h3>Other machines</h3>
+<table><tr><th>Machine</th><th>How to start the service</th></tr><tr><td>Raspberry Pi / Linux</td><td><code>python3 /home/pi/ams/ams_monitor_nas.py --ip 192.168.77.10 --port 8765</code> To start automatically at boot: add the line <code>@reboot python3 /home/pi/ams/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 &amp;</code> in <code>crontab -e</code>.</td></tr><tr><td>Windows PC that is always on</td><td><code>python ams_monitor_nas.py --ip 192.168.77.10 --port 8765</code> Create a task in &quot;Task Scheduler&quot; that runs it at startup.</td></tr></table>
+<h3>Tailscale: reach the web page from your phone away from home</h3>
+<p><b>What it does:</b> Tailscale creates a private, encrypted network between your devices (NAS and phone). Each device gets its own address starting with <code>100.</code>, and they find each other over the internet without you opening anything in the router. Only devices signed in to <b>your</b> account get in. It is free for personal use.</p>
+<ol><li><b>Create an account.</b> Go to <code>tailscale.com</code> and press &quot;Get started&quot;. You sign in with an existing Google, Microsoft, Apple or GitHub account. You do not create a password of your own.</li><li><b>Install and turn it on on the NAS.</b> Package Center → search &quot;Tailscale&quot; → install → open it → &quot;Log in&quot;. You get a link that you open in the browser and sign in with the <b>same account</b>. Press &quot;Connect&quot;.</li><li><b>Install on your phone.</b> Download the <b>Tailscale</b> app (Google Play / App Store), sign in with the <b>same account</b> and turn the switch on.</li><li><b>Find the address.</b> Open <code>login.tailscale.com/admin/machines</code> on the PC. All your devices are listed there with an address (for example <code>100.x.y.z</code>) and a name (for example <code>min-nas</code>).</li><li><b>Open the page on your phone</b> (Tailscale must be on): <code>http://100.x.y.z:8765</code> or <code>http://min-nas:8765</code>. Use <b>http</b>, not https. The browser may say &quot;not secure&quot;, but the connection is encrypted by Tailscale. Bookmark the page or add it to your home screen.</li></ol>
+<div class="advarsel"><b>Security:</b> Do not open port 8765 in the router and do not turn on &quot;Funnel&quot; in Tailscale. The page would then be visible to everyone. With Tailscale only, just your own devices get in.</div>
+<h3>What it looks like on the phone</h3>
+<p>At the top, power now and consumption. Below, the curve with buttons for the time range (1 min to 24 hours), the arrows and &quot;Go to day&quot; to look back, and a dashed line for the average. Drag to scroll, pinch to zoom, tap the curve to see time and power.</p>
+<h3>Notification to your phone (ntfy)</h3>
+<ol><li>Install the <b>ntfy</b> app on your phone. Press + and subscribe to a long, random <b>topic name</b> that you make up yourself, for example <code>raggen7-ams-your-secret-name</code>. The name works like a password, so do not share it.</li><li>Change the command in the NAS task to this (change the topic): <code>python3 /volume1/homes/Raggen7_AMS_Monitor/ams_monitor_nas.py --ip 192.168.77.10 --port 8765 --pris 1.00 --ntfy raggen7-ams-your-secret-name --varsel-w 2600 --varsel-a 10 --varsel-sek 30 --natt-w 150</code></li><li>Test from the PC (should give a message on your phone): <code>curl -d &quot;Test from AMS Monitor&quot; ntfy.sh/raggen7-ams-your-secret-name</code></li></ol>
+<table><tr><th>Option</th><th>Meaning</th></tr><tr><td><code>--varsel-w 2600</code></td><td>notify when the power is over 2600 W (0 = off)</td></tr><tr><td><code>--varsel-a 10</code></td><td>notify when a phase is over 10 A (0 = off)</td></tr><tr><td><code>--varsel-sek 30</code></td><td>the limit must be exceeded for this long (seconds)</td></tr><tr><td><code>--natt-w 150</code></td><td>notify if consumption is over 150 W in the middle of the night (00–05)</td></tr><tr><td><code>--pris 1.00</code></td><td>kroner per kWh that the web page uses to show approximate cost</td></tr></table>
+<p>The messages go through ntfy.sh and contain only a short text. Full guide: <code>nas\OPPSETT_SYNOLOGY.md</code>.</p></div>
+        <img loading="lazy" src="bilder/amsmonitor_manual_09.webp" alt="Optional: log around the clock and view it on your phone">
+    </section>
+    <div class="card">
+        <div class="button-bar">
+            <a class="button" href="https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest" target="_blank" rel="noopener"><span class="en">Download and try it</span><span class="no">Last ned og test</span></a>
+            <a class="button" href="amsmonitor.html"><span class="en">About the program</span><span class="no">Om programmet</span></a>
+        </div>
+        <p class="small"><span class="en">Last updated</span><span class="no">Sist oppdatert</span>: 2026-12-06 &middot; raggen7@live.no</p>
+    </div>
+    <dialog id="stor"><img alt=""></dialog>
+    <script>
+        (function () {
+            var b = document.body, v = (localStorage.getItem("manual_sprak") || ((navigator.language || "en").toLowerCase().match(/^(no|nb|nn)/) ? "no" : "en"));
+            function sett(s) {
+                b.className = "l-" + s; document.documentElement.lang = s;
+                var k = document.querySelectorAll(".sprak button");
+                for (var i = 0; i < k.length; i++) k[i].className = k[i].getAttribute("data-s") === s ? "pa" : "";
+                try { localStorage.setItem("manual_sprak", s); } catch (e) {}
+            }
+            var kn = document.querySelectorAll(".sprak button");
+            for (var i = 0; i < kn.length; i++) kn[i].onclick = function () { sett(this.getAttribute("data-s")); };
+            sett(v);
+            var d = document.getElementById("stor"), bi = d.querySelector("img"), ib = document.querySelectorAll(".step img");
+            for (var j = 0; j < ib.length; j++) ib[j].onclick = function () { bi.src = this.src; d.showModal(); };
+            d.onclick = function () { d.close(); };
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- GENERERT av GITHUB_PUBLISER (manualside): rediger manuset i programmet, ikke her -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Check security, free up space, see what is using your resources and test your network, without digging through Windows menus. Explanations are in plain language">
+    <title>Raggen7 PC Kontroll – manual</title>
+    <link rel="canonical" href="https://raggen7.github.io/pckontroll_manual.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Raggen7 PC Kontroll – manual">
+    <meta property="og:description" content="Check security, free up space, see what is using your resources and test your network, without digging through Windows menus. Explanations are in plain language">
+    <meta property="og:url" content="https://raggen7.github.io/pckontroll_manual.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://raggen7.github.io/bilder/pckontroll_manual_01.webp">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Raggen7 PC Kontroll", "description": "Check security, free up space, see what is using your resources and test your network, without digging through Windows menus. Explanations are in plain language", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "url": "https://raggen7.github.io/pckontroll_manual.html", "downloadUrl": "https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest", "publisher": {"@type": "Organization", "name": "Raggen7"}, "inLanguage": ["en", "no"], "screenshot": "https://raggen7.github.io/bilder/pckontroll_manual_01.webp"}</script>
+    <link rel="icon" type="image/png" href="raggen7.png">
+    <style>
+        body { background-color: #0f172a; color: white; font-family: "Segoe UI", Arial, sans-serif; max-width: 1000px; margin: auto; padding: 30px; line-height: 1.55; }
+        h1 { color: #00c8ff; text-align: center; margin-bottom: 4px; }
+        h2 { color: #00c8ff; margin-top: 0; }
+        a { color: #00c8ff; }
+        .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-top: 20px; }
+        .nr { display: inline-block; background: #00c8ff; color: #0f172a; border-radius: 50%; min-width: 30px; height: 30px; text-align: center; font-weight: 700; line-height: 30px; margin-right: 8px; }
+        .step img { width: 100%; height: auto; border: 1px solid #334155; border-radius: 8px; margin-top: 12px; cursor: zoom-in; }
+        .tips, .advarsel { padding: 10px 16px; border-radius: 6px; margin-top: 12px; }
+        .tips { background: #0c4a6e; border-left: 5px solid #38bdf8; }
+        .advarsel { background: #5b3a06; border-left: 5px solid #f59e0b; }
+        .button-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+        .button { background: #00c8ff; color: black; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; border: 0; font-size: 16px; cursor: pointer; }
+        .button:hover { background: #4ddfff; }
+        .sprak { margin-left: auto; display: flex; gap: 6px; }
+        .sprak button { background: #334155; color: white; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+        .sprak button.pa { background: #00c8ff; color: black; font-weight: bold; }
+        .innhold a { display: block; padding: 2px 0; text-decoration: none; }
+        h3 { color: #7dd3fc; margin: 18px 0 6px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+        td, th { border: 1px solid #334155; padding: 6px 10px; text-align: left; vertical-align: top; }
+        th { background: #0f172a; }
+        code { word-break: break-all; background: #0f172a; padding: 1px 6px; border-radius: 4px; }
+        pre { background: #0f172a; padding: 10px 14px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+        .small { color: #94a3b8; font-size: 14px; }
+        body.l-no .en, body.l-en .no { display: none; }
+        dialog { background: #0f172a; border: 1px solid #334155; border-radius: 8px; max-width: 96vw; max-height: 96vh; padding: 8px; }
+        dialog img { max-width: 92vw; max-height: 88vh; display: block; }
+        dialog::backdrop { background: rgba(0, 0, 0, .8); }
+        @media (max-width: 600px) { body { padding: 16px; } .sprak { margin-left: 0; } }
+    </style>
+</head>
+<body class="l-en">
+    <div class="button-bar">
+        <a href="pckontroll.html">&larr; <span class="en">Back to the program</span><span class="no">Tilbake til programmet</span></a>
+        <span class="sprak"><button type="button" data-s="no">Norsk</button><button type="button" data-s="en">English</button></span>
+    </div>
+    <h1><span class="no">Raggen7 PC Kontroll – manual</span><span class="en">Raggen7 PC Kontroll – manual</span></h1>
+    <div class="card">
+<div class="no"><p>Sjekk sikkerheten, rydd plass, se hva som bruker kreftene og test nettet, uten å lete i Windows sine menyer. Du får forklaringer på vanlig norsk. Programmet erstatter ikke antivirus; det er inspektøren du tilkaller.</p></div><div class="en"><p>Check security, free up space, see what is using your resources and test your network, without digging through Windows menus. Explanations are in plain language. It does not replace your antivirus; it is the inspector you call in.</p></div>
+    </div>
+    <div class="card innhold">
+        <h2><span class="en">Contents</span><span class="no">Innhold</span></h2>
+        <a href="#t1"><span class="nr">1</span><span class="no">Ultimate PC Doktor</span><span class="en">Ultimate PC Doktor</span></a>
+        <a href="#t2"><span class="nr">2</span><span class="no">Jeg vil fikse …</span><span class="en">Jeg vil fikse …</span></a>
+        <a href="#t3"><span class="nr">3</span><span class="no">Rydd i høyreklikk-menyen</span><span class="en">Rydd i høyreklikk-menyen</span></a>
+        <a href="#t4"><span class="nr">4</span><span class="no">Power Tools</span><span class="en">Power Tools</span></a>
+        <a href="#t5"><span class="nr">5</span><span class="no">Læringsmodus</span><span class="en">Læringsmodus</span></a>
+        <a href="#t6"><span class="nr">6</span><span class="no">Søk i hele programmet</span><span class="en">Søk i hele programmet</span></a>
+        <a href="#t7"><span class="nr">7</span><span class="no">Gratis API-nøkler</span><span class="en">Gratis API-nøkler</span></a>
+    </div>
+    <section class="card step" id="t1">
+        <h2><span class="nr">1</span><span class="no">Ultimate PC Doktor</span><span class="en">Ultimate PC Doktor</span></h2>
+        <div class="no"><p>PC Doktor, Power Tools, God Mode og Læringsmodus ligger i ett vindu.</p>
+<ol><li>Alt i én side</li><li>Fire faner</li></ol></div><div class="en"><p>PC Doktor, Power Tools, God Mode og Læringsmodus ligger i ett vindu.</p>
+<ol><li>Alt i én side</li><li>Fire faner</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_01.webp" alt="Ultimate PC Doktor">
+    </section>
+
+    <section class="card step" id="t2">
+        <h2><span class="nr">2</span><span class="no">Jeg vil fikse …</span><span class="en">Jeg vil fikse …</span></h2>
+        <div class="no"><p>Windows&#x27; skjulte verktøy samlet. Velg hva som plager deg, så vises bare det som hjelper.</p>
+<ol><li>Velg problemet ditt</li><li>Riktige verktøy, i rekkefølge</li><li>Teknisk og på vanlig norsk</li></ol></div><div class="en"><p>Windows&#x27; skjulte verktøy samlet. Velg hva som plager deg, så vises bare det som hjelper.</p>
+<ol><li>Velg problemet ditt</li><li>Riktige verktøy, i rekkefølge</li><li>Teknisk og på vanlig norsk</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_02.webp" alt="Jeg vil fikse …">
+    </section>
+
+    <section class="card step" id="t3">
+        <h2><span class="nr">3</span><span class="no">Rydd i høyreklikk-menyen</span><span class="en">Rydd i høyreklikk-menyen</span></h2>
+        <div class="no"><p>Klikk på ☑ i Status for å slå en oppføring av eller på. Gjelder også Windows 11-apper.</p>
+<ol><li>Alle oppføringer i menyen</li><li>Hva den gjør og hvilket program</li></ol></div><div class="en"><p>Klikk på ☑ i Status for å slå en oppføring av eller på. Gjelder også Windows 11-apper.</p>
+<ol><li>Alle oppføringer i menyen</li><li>Hva den gjør og hvilket program</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_03.webp" alt="Rydd i høyreklikk-menyen">
+    </section>
+
+    <section class="card step" id="t4">
+        <h2><span class="nr">4</span><span class="no">Power Tools</span><span class="en">Power Tools</span></h2>
+        <div class="no"><p>En enkel utgave av Microsoft PowerToys. Hurtigtaster vises, og PowerToys kan installeres herfra.</p>
+<ol><li>Moduler: slå av og på</li></ol></div><div class="en"><p>En enkel utgave av Microsoft PowerToys. Hurtigtaster vises, og PowerToys kan installeres herfra.</p>
+<ol><li>Moduler: slå av og på</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_04.webp" alt="Power Tools">
+    </section>
+
+    <section class="card step" id="t5">
+        <h2><span class="nr">5</span><span class="no">Læringsmodus</span><span class="en">Læringsmodus</span></h2>
+        <div class="no"><p>Slå opp hva alt betyr, med risiko og når du bør bruke det.</p>
+<ol><li>Søk i oppslagsverket</li><li>Begreper og verktøy</li><li>Teknisk og vanlig norsk</li></ol></div><div class="en"><p>Slå opp hva alt betyr, med risiko og når du bør bruke det.</p>
+<ol><li>Søk i oppslagsverket</li><li>Begreper og verktøy</li><li>Teknisk og vanlig norsk</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_05.webp" alt="Læringsmodus">
+    </section>
+
+    <section class="card step" id="t6">
+        <h2><span class="nr">6</span><span class="no">Søk i hele programmet</span><span class="en">Søk i hele programmet</span></h2>
+        <div class="no"><p>Treffene kommer mens du skriver. Klikk et treff, så åpnes funksjonen og blinker.</p>
+<ol><li>Trykk Ctrl+K og skriv</li></ol></div><div class="en"><p>Treffene kommer mens du skriver. Klikk et treff, så åpnes funksjonen og blinker.</p>
+<ol><li>Trykk Ctrl+K og skriv</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_06.webp" alt="Søk i hele programmet">
+    </section>
+
+    <section class="card step" id="t7">
+        <h2><span class="nr">7</span><span class="no">Gratis API-nøkler</span><span class="en">Gratis API-nøkler</span></h2>
+        <div class="no"><p>Nøklene gir sterkere sjekk hos VirusTotal. Programmet forklarer dem første gang du åpner siden.</p>
+<ol><li>Valgfrie gratisnøkler</li></ol></div><div class="en"><p>Nøklene gir sterkere sjekk hos VirusTotal. Programmet forklarer dem første gang du åpner siden.</p>
+<ol><li>Valgfrie gratisnøkler</li></ol></div>
+        <img loading="lazy" src="bilder/pckontroll_manual_07.webp" alt="Gratis API-nøkler">
+    </section>
+    <div class="card">
+        <div class="button-bar">
+            <a class="button" href="https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest" target="_blank" rel="noopener"><span class="en">Download and try it</span><span class="no">Last ned og test</span></a>
+            <a class="button" href="pckontroll.html"><span class="en">About the program</span><span class="no">Om programmet</span></a>
+        </div>
+        <p class="small"><span class="en">Last updated</span><span class="no">Sist oppdatert</span>: 2026-12-06 &middot; raggen7@live.no</p>
+    </div>
+    <dialog id="stor"><img alt=""></dialog>
+    <script>
+        (function () {
+            var b = document.body, v = (localStorage.getItem("manual_sprak") || ((navigator.language || "en").toLowerCase().match(/^(no|nb|nn)/) ? "no" : "en"));
+            function sett(s) {
+                b.className = "l-" + s; document.documentElement.lang = s;
+                var k = document.querySelectorAll(".sprak button");
+                for (var i = 0; i < k.length; i++) k[i].className = k[i].getAttribute("data-s") === s ? "pa" : "";
+                try { localStorage.setItem("manual_sprak", s); } catch (e) {}
+            }
+            var kn = document.querySelectorAll(".sprak button");
+            for (var i = 0; i < kn.length; i++) kn[i].onclick = function () { sett(this.getAttribute("data-s")); };
+            sett(v);
+            var d = document.getElementById("stor"), bi = d.querySelector("img"), ib = document.querySelectorAll(".step img");
+            for (var j = 0; j < ib.length; j++) ib[j].onclick = function () { bi.src = this.src; d.showModal(); };
+            d.onclick = function () { d.close(); };
+        })();
+    </script>
+</body>
+</html>

@@ -19,6 +19,7 @@ Nettside: **https://raggen7.github.io**
 | <!--rad:Raggen7_Skjermstudio-->**Raggen7 Skjermstudio (Screen Studio)** | Screen recording with audio and zoom, plus an advanced snipping tool in one app. / Skjermopptak med lyd og zoom, og et avansert utklippsverktøy i samme program. | [Latest release](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest) |
 | <!--rad:Raggen7_Ams_Monitor-->**Raggen7 Ams Monitor** | See your power use live, and what it costs. / Se strømforbruket ditt live, og hva det koster. | [Latest release](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest) |
 | <!--rad:Raggen7_Video_Kompressor-->**Raggen7 Video Kompressor** | Smaller videos with one choice, or straight from right-click to e-mail and MMS. / Mindre videofiler med ett valg, eller rett fra høyreklikk til e-post og MMS. | [Latest release](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest) |
+| <!--rad:Raggen7_Google_Takeout-->**Raggen7 Google Takeout** | Right dates, a tidy collection and more free space in Google Photos / Riktig dato, ryddet samling og mer ledig plass i Google Foto | [Latest release](https://github.com/Raggen7/Raggen7_Google_Takeout/releases/latest) |
 <!-- PROGRAMMER_SLUTT -->
 
 

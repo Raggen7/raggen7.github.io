@@ -21,6 +21,7 @@ Nettside: **https://raggen7.github.io**
 | <!--rad:Raggen7_Video_Kompressor-->**Raggen7 Video Kompressor** | Smaller videos with one choice, or straight from right-click to e-mail and MMS. / Mindre videofiler med ett valg, eller rett fra høyreklikk til e-post og MMS. | [Latest release](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest) |
 | <!--rad:Raggen7_Google_Takeout-->**Raggen7 Google Takeout** | Right dates, a tidy collection and more free space in Google Photos / Riktig dato, ryddet samling og mer ledig plass i Google Foto | [Latest release](https://github.com/Raggen7/Raggen7_Google_Takeout/releases/latest) |
 | <!--rad:Raggen7_Mediainfo-->**Raggen7 Mediainfo** | Frame count, resolution, audio and the differences between files – from a right-click. / Antall frames, oppløsning, lyd og forskjeller mellom filene – rett fra høyreklikk. | [Latest release](https://github.com/Raggen7/Raggen7_Mediainfo/releases/latest) |
+| <!--rad:RAGGEN7_MEDIA_SAMMENLIGNER-->**Raggen7 Media Sammenligner** | See and hear the difference: compare videos, pictures and music side by side. / Se og hør forskjellen: sammenlign videoer, bilder og musikk side om side. | [Latest release](https://github.com/Raggen7/RAGGEN7_MEDIA_SAMMENLIGNER/releases/latest) |
 <!-- PROGRAMMER_SLUTT -->
 
 
